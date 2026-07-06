@@ -1,0 +1,8 @@
+flutter_native_splash:
+  color: "#1F162B"
+  image: assets/images/splash.png
+  android: true
+  ios: true
+  android_12:
+    image: assets/images/splash.png
+    color: "#1F162B"
