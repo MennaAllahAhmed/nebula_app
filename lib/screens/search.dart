@@ -56,7 +56,7 @@ class _SearchState extends State<Search> {
   List<Category> get filteredData {
     if (searchQuery.isEmpty) return data;
     return data.where((item) {
-      final title = item.title?.toLowerCase() ?? '';
+      final String title = item.title?.toLowerCase() ?? '';
       return title.contains(searchQuery.toLowerCase());
     }).toList();
   }
